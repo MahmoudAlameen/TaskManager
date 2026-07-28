@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/Core/">
+    <Project Path="Taskmanager.Application/Taskmanager.Application.csproj" Id="46e0b3f8-3dc4-4def-8bc7-138db94bdb83" />
+    <Project Path="TaskManager.Domain/TaskManager.Domain.csproj" Id="b03131b1-f823-4363-a5f1-b28e3ade19db" />
+  </Folder>
+  <Folder Name="/Src/Infrastructure/">
+    <Project Path="TaskManager.Persistence/TaskManager.Persistence.csproj" Id="1931afb3-74f8-439d-b051-6beb4d7ac04d" />
+  </Folder>
+  <Folder Name="/Src/Presentations/">
+    <Project Path="TaskManager.Presentation/TaskManager.Presentation.csproj" Id="9c7ca6fb-a2f3-4b23-9942-4206b4eda6d7" />
+  </Folder>
+</Solution>

@@ -1,0 +1,71 @@
+/* Page Title */
+h2 {
+    font-weight: 600;
+}
+
+/* Table */
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+/* Action buttons */
+.table td:last-child {
+    white-space: nowrap;
+}
+
+.table td:last-child .btn {
+    min-width: 70px;
+}
+
+/* Table hover */
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Modal */
+.modal-header {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+/* Validation */
+.text-danger {
+    font-size: 0.875rem;
+}
+
+/* Form Controls */
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+/* Empty table message */
+.table td[colspan] {
+    padding: 30px;
+    font-style: italic;
+    color: gray;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .d-flex {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .d-flex .btn {
+        margin-top: 15px;
+    }
+
+    .table td:last-child .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
